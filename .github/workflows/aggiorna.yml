@@ -1,0 +1,40 @@
+name: Aggiorna e pubblica
+on:
+  push: {branches: [main]}
+  schedule: [{cron: '17 3 * * *'}] # 4:17 in Italia d'inverno, 5:17 d'estate
+  workflow_dispatch:
+permissions: {contents: read}
+concurrency: aggiorna
+jobs:
+  aggiorna:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions: {contents: write}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: node prova.mjs
+      - run: node aggiorna.mjs
+      - name: Salva i nuovi dati
+        run: |
+          git config user.name 'MorgaMagnum'
+          git config user.email '104542418+MorgaMagnum@users.noreply.github.com'
+          git add stato.json pubblica/eventi.js
+          git diff --cached --quiet || (git commit -m "chore: aggiorna eventi" && git push)
+      # Fallisce, e GitHub avvisa per email, se una fonte tace da più di 3 giorni
+      - run: node aggiorna.mjs --controlla
+  pubblica:
+    needs: aggiorna
+    if: ${{ !cancelled() }} # pubblica anche dopo un avviso sulle fonti
+    runs-on: ubuntu-latest
+    permissions: {contents: read, pages: write, id-token: write}
+    environment: {name: github-pages, url: '${{ steps.sito.outputs.page_url }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: pubblica}
+      - id: sito
+        uses: actions/deploy-pages@v4
