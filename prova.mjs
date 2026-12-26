@@ -1,3 +1,4 @@
+import{readFileSync}from'node:fs';
 import assert from'node:assert/strict';import{testo,periodo,periodi,somiglia,titolo,doppi,tipo,vietato}from'./lettura.mjs';
 const P=(t,s,e)=>{const r=periodo(testo(t));assert.deepEqual(r&&[r.s,r.e],s&&[s,e],t)};
 P('Dal 26 settembre 2025 al 25 gennaio 2026','2025-09-26','2026-01-25');P('15 Ott - 02 Mag 2027','2026-10-15','2027-05-02');P('4 Dic 2026 > 5 Set 2027','2026-12-04','2027-09-05');
@@ -8,4 +9,7 @@ P('31 febbraio - 3 marzo 2027',null);P('aperto dalle 10 alle 18, tel. 055 12 34'
 assert.equal(titolo('IL METODO GIACOMO E LA LUCE'),'Il Metodo Giacomo e la Luce');assert.equal(tipo('Altro','Mostra: x'),'mostre');
 const a={p:'FI',k:'mostre',s:'2026-09-25',e:'2027-01-24',t:'Broken. Il potere del frammento'};assert(doppi(a,{...a,t:'Mostra "Broken - Il potere del frammento"'}));assert(!doppi(a,{...a,t:'Joanna Piotrowska. Burrowed'}));assert(!doppi(a,{...a,p:'PI'}));
 assert(vietato('User-agent: *\nDisallow: /admin','/admin/x'));assert(!vietato('User-agent: *\nDisallow:','/mostre'));assert(!vietato('User-agent: Bad\nDisallow: /','/mostre'));assert(vietato('User-agent: *\nDisallow: /\nAllow: /pub','/mostre'));
+// Collezioni permanenti: campi completi, nessun doppione, almeno una per ognuna delle 107 province
+const C=JSON.parse(readFileSync(new URL('permanenti.json',import.meta.url),'utf8')),chi=C.map(([,v,c,p])=>v+c+p);
+assert(C.every(x=>x.length===6&&x.slice(0,5).every(Boolean)&&/^https?:/.test(x[4])));assert.equal(new Set(chi).size,C.length,chi.filter((x,i)=>chi.indexOf(x)<i).join());assert.equal(new Set(C.map(x=>x[3])).size,107);
 console.log('letture OK');
