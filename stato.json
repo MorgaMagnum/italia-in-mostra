@@ -1,141 +1,145 @@
 {
  "fonti": {
   "Gallerie Nazionali Barberini Corsini": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 23
   },
-  "Kunst Meran Merano Arte": {
-   "ok": "2026-12-25",
+  "Santa Maria della Scala": {
+   "ok": "2026-12-26",
    "n": 2
   },
+  "Kunst Meran Merano Arte": {
+   "ok": "2026-12-26",
+   "n": 2
+  },
+  "Open Data Hub Alto Adige": {
+   "ok": "2026-12-26",
+   "n": 12
+  },
+  "Pinacoteca di Brera": {
+   "ok": "2026-12-26",
+   "n": 3
+  },
+  "Museion": {
+   "ok": "2026-12-26",
+   "n": 3
+  },
+  "Palazzo Reale": {
+   "ok": "2026-12-26",
+   "n": 8
+  },
   "Centro Pecci": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 6
   },
-  "Palazzo Blu": {
-   "ok": "2026-12-25",
-   "n": 1
+  "Gallerie d’Italia Milano": {
+   "ok": "2026-12-26",
+   "n": 2
   },
   "Fondazione Ragghianti": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (1 pagine viste)"
   },
-  "Museion": {
-   "ok": "2026-12-25",
-   "n": 3
-  },
-  "Pinacoteca di Brera": {
-   "ok": "2026-12-25",
-   "n": 3
-  },
-  "Santa Maria della Scala": {
-   "ok": "2026-12-25",
-   "n": 2
-  },
-  "Gallerie d’Italia Milano": {
-   "ok": "2026-12-25",
+  "Gallerie d’Italia Vicenza": {
+   "ok": "2026-12-26",
    "n": 2
   },
   "Gallerie d’Italia Torino": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 3
   },
-  "Gallerie d’Italia Vicenza": {
-   "ok": "2026-12-25",
-   "n": 2
-  },
   "Gallerie d’Italia Napoli": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 2
   },
-  "Palazzo Reale": {
-   "ok": "2026-12-25",
-   "n": 8
+  "Palazzo Blu": {
+   "ok": "2026-12-26",
+   "n": 1
   },
-  "Open Data Hub Alto Adige": {
-   "ok": "2026-12-25",
-   "n": 12
+  "Musei Reali": {
+   "ok": "2026-12-26",
+   "n": 3
   },
   "Triennale": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 8
   },
   "GAMeC": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 1
-  },
-  "Mart": {
-   "ok": "2026-12-25",
-   "n": 6
-  },
-  "Musei Reali": {
-   "ok": "2026-12-25",
-   "n": 3
   },
   "Palazzo Strozzi": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 4
+  },
+  "Mart": {
+   "ok": "2026-12-26",
+   "n": 6
   },
   "Forte di Bard": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 7
-  },
-  "Fondazione Sandretto Re Rebaudengo": {
-   "ok": "2026-12-25",
-   "n": 5
   },
   "Palazzo Roverella": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 1
+  },
+  "Fondazione Sandretto Re Rebaudengo": {
+   "ok": "2026-12-26",
+   "n": 5
   },
   "GAM": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 7
   },
-  "Museo Civico San Domenico": {
-   "ok": "2026-12-25",
-   "n": 1
-  },
   "Palazzo Ducale": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 4
+  },
+  "Museo Civico San Domenico": {
+   "ok": "2026-12-26",
+   "n": 1
   },
   "Palazzo Madama": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (9 pagine viste)"
   },
-  "CAMERA": {
-   "ok": "2026-12-25",
-   "n": 5
-  },
   "Palazzo dei Diamanti": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 2
   },
   "Palazzo Bonaparte": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 1
+  },
+  "CAMERA": {
+   "ok": "2026-12-26",
+   "n": 5
   },
   "Castello di Rivoli": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 1
   },
-  "MAXXI L’Aquila": {
-   "ok": "2026-12-25",
-   "n": 0
-  },
   "MAXXI": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 12
   },
   "MAO": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 5
   },
+  "Scuderie del Quirinale": {
+   "ok": "2026-12-26",
+   "n": 1
+  },
+  "MAXXI L’Aquila": {
+   "ok": "2026-12-26",
+   "n": 0
+  },
   "MAN": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 4
   },
   "Galleria Nazionale dell’Umbria": {
@@ -143,20 +147,16 @@
    "dal": "2026-12-24",
    "errore": "fetch failed"
   },
-  "Scuderie del Quirinale": {
-   "ok": "2026-12-25",
-   "n": 1
-  },
   "Musei Civici di Treviso": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 2
   },
-  "Museo di Capodimonte": {
-   "ok": "2026-12-25",
-   "n": 6
+  "Musei Civici di Venezia": {
+   "ok": "2026-12-26",
+   "n": 8
   },
   "Palazzo Esposizioni": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 4
   },
   "Fondazione Burri": {
@@ -164,24 +164,24 @@
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (14 pagine viste)"
   },
-  "Musei Civici di Venezia": {
-   "ok": "2026-12-25",
-   "n": 8
-  },
-  "Musei in Comune": {
-   "ok": "2026-12-25",
-   "n": 21
-  },
   "Madre": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 1
   },
   "Villa Manin": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 2
   },
+  "Museo di Capodimonte": {
+   "ok": "2026-12-26",
+   "n": 6
+  },
+  "Musei in Comune": {
+   "ok": "2026-12-26",
+   "n": 21
+  },
   "Ministero della Cultura": {
-   "ok": "2026-12-25",
+   "ok": "2026-12-26",
    "n": 116
   }
  },
