@@ -4,35 +4,31 @@
    "ok": "2026-12-26",
    "n": 23
   },
-  "Santa Maria della Scala": {
-   "ok": "2026-12-26",
-   "n": 2
-  },
   "Kunst Meran Merano Arte": {
    "ok": "2026-12-26",
    "n": 2
   },
-  "Open Data Hub Alto Adige": {
+  "Palazzo Blu": {
    "ok": "2026-12-26",
-   "n": 12
-  },
-  "Pinacoteca di Brera": {
-   "ok": "2026-12-26",
-   "n": 3
-  },
-  "Museion": {
-   "ok": "2026-12-26",
-   "n": 3
-  },
-  "Palazzo Reale": {
-   "ok": "2026-12-26",
-   "n": 8
+   "n": 1
   },
   "Centro Pecci": {
    "ok": "2026-12-26",
    "n": 6
   },
-  "Gallerie d’Italia Milano": {
+  "Open Data Hub Alto Adige": {
+   "ok": "2026-12-26",
+   "n": 12
+  },
+  "Museion": {
+   "ok": "2026-12-26",
+   "n": 3
+  },
+  "Pinacoteca di Brera": {
+   "ok": "2026-12-26",
+   "n": 3
+  },
+  "Santa Maria della Scala": {
    "ok": "2026-12-26",
    "n": 2
   },
@@ -40,6 +36,10 @@
    "ok": null,
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (1 pagine viste)"
+  },
+  "Gallerie d’Italia Milano": {
+   "ok": "2026-12-26",
+   "n": 2
   },
   "Gallerie d’Italia Vicenza": {
    "ok": "2026-12-26",
@@ -53,64 +53,35 @@
    "ok": "2026-12-26",
    "n": 2
   },
-  "Palazzo Blu": {
+  "Palazzo Reale": {
    "ok": "2026-12-26",
-   "n": 1
-  },
-  "Musei Reali": {
-   "ok": "2026-12-26",
-   "n": 3
+   "n": 8
   },
   "Triennale": {
    "ok": "2026-12-26",
    "n": 8
   },
-  "GAMeC": {
+  "Musei Reali": {
    "ok": "2026-12-26",
-   "n": 1
-  },
-  "Palazzo Strozzi": {
-   "ok": "2026-12-26",
-   "n": 4
+   "n": 3
   },
   "Mart": {
    "ok": "2026-12-26",
    "n": 6
   },
-  "Forte di Bard": {
+  "Palazzo Strozzi": {
    "ok": "2026-12-26",
-   "n": 7
-  },
-  "Palazzo Roverella": {
-   "ok": "2026-12-26",
-   "n": 1
+   "n": 4
   },
   "Fondazione Sandretto Re Rebaudengo": {
    "ok": "2026-12-26",
    "n": 5
   },
-  "GAM": {
-   "ok": "2026-12-26",
-   "n": 7
-  },
-  "Palazzo Ducale": {
-   "ok": "2026-12-26",
-   "n": 4
-  },
-  "Museo Civico San Domenico": {
+  "GAMeC": {
    "ok": "2026-12-26",
    "n": 1
   },
-  "Palazzo Madama": {
-   "ok": null,
-   "dal": "2026-12-24",
-   "errore": "nessuna mostra leggibile (9 pagine viste)"
-  },
-  "Palazzo dei Diamanti": {
-   "ok": "2026-12-26",
-   "n": 2
-  },
-  "Palazzo Bonaparte": {
+  "Palazzo Roverella": {
    "ok": "2026-12-26",
    "n": 1
   },
@@ -118,7 +89,44 @@
    "ok": "2026-12-26",
    "n": 5
   },
+  "Forte di Bard": {
+   "ok": "2026-12-26",
+   "n": 7
+  },
+  "Museo Civico San Domenico": {
+   "ok": "2026-12-26",
+   "n": 1
+  },
+  "GAM": {
+   "ok": "2026-12-26",
+   "n": 7
+  },
+  "Palazzo Madama": {
+   "ok": null,
+   "dal": "2026-12-24",
+   "errore": "nessuna mostra leggibile (9 pagine viste)"
+  },
+  "Palazzo Ducale": {
+   "ok": "2026-12-26",
+   "n": 4
+  },
+  "Palazzo dei Diamanti": {
+   "ok": "2026-12-26",
+   "n": 2
+  },
   "Castello di Rivoli": {
+   "ok": "2026-12-26",
+   "n": 1
+  },
+  "Palazzo Bonaparte": {
+   "ok": "2026-12-26",
+   "n": 1
+  },
+  "MAXXI L’Aquila": {
+   "ok": "2026-12-26",
+   "n": 0
+  },
+  "Scuderie del Quirinale": {
    "ok": "2026-12-26",
    "n": 1
   },
@@ -129,14 +137,6 @@
   "MAO": {
    "ok": "2026-12-26",
    "n": 5
-  },
-  "Scuderie del Quirinale": {
-   "ok": "2026-12-26",
-   "n": 1
-  },
-  "MAXXI L’Aquila": {
-   "ok": "2026-12-26",
-   "n": 0
   },
   "MAN": {
    "ok": "2026-12-26",
@@ -151,10 +151,6 @@
    "ok": "2026-12-26",
    "n": 2
   },
-  "Musei Civici di Venezia": {
-   "ok": "2026-12-26",
-   "n": 8
-  },
   "Palazzo Esposizioni": {
    "ok": "2026-12-26",
    "n": 4
@@ -164,9 +160,17 @@
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (14 pagine viste)"
   },
+  "Musei Civici di Venezia": {
+   "ok": "2026-12-26",
+   "n": 8
+  },
   "Madre": {
    "ok": "2026-12-26",
    "n": 1
+  },
+  "Musei in Comune": {
+   "ok": "2026-12-26",
+   "n": 21
   },
   "Villa Manin": {
    "ok": "2026-12-26",
@@ -175,10 +179,6 @@
   "Museo di Capodimonte": {
    "ok": "2026-12-26",
    "n": 6
-  },
-  "Musei in Comune": {
-   "ok": "2026-12-26",
-   "n": 21
   },
   "Ministero della Cultura": {
    "ok": "2026-12-26",
