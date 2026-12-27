@@ -1,35 +1,47 @@
 {
  "fonti": {
   "Gallerie Nazionali Barberini Corsini": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 23
   },
   "Kunst Meran Merano Arte": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 2
   },
   "Palazzo Blu": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 1
   },
   "Centro Pecci": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 6
   },
   "Open Data Hub Alto Adige": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 12
   },
+  "Santa Maria della Scala": {
+   "ok": "2026-12-27",
+   "n": 2
+  },
   "Museion": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 3
+  },
+  "Gallerie d’Italia Milano": {
+   "ok": "2026-12-27",
+   "n": 2
   },
   "Pinacoteca di Brera": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 3
   },
-  "Santa Maria della Scala": {
-   "ok": "2026-12-26",
+  "Gallerie d’Italia Torino": {
+   "ok": "2026-12-27",
+   "n": 3
+  },
+  "Gallerie d’Italia Vicenza": {
+   "ok": "2026-12-27",
    "n": 2
   },
   "Fondazione Ragghianti": {
@@ -37,69 +49,53 @@
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (1 pagine viste)"
   },
-  "Gallerie d’Italia Milano": {
-   "ok": "2026-12-26",
-   "n": 2
-  },
-  "Gallerie d’Italia Vicenza": {
-   "ok": "2026-12-26",
-   "n": 2
-  },
-  "Gallerie d’Italia Torino": {
-   "ok": "2026-12-26",
-   "n": 3
-  },
   "Gallerie d’Italia Napoli": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 2
   },
   "Palazzo Reale": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 8
   },
   "Triennale": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 8
   },
-  "Musei Reali": {
-   "ok": "2026-12-26",
-   "n": 3
-  },
   "Mart": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 6
   },
+  "Musei Reali": {
+   "ok": "2026-12-27",
+   "n": 3
+  },
   "Palazzo Strozzi": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 4
   },
-  "Fondazione Sandretto Re Rebaudengo": {
-   "ok": "2026-12-26",
-   "n": 5
-  },
   "GAMeC": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 1
-  },
-  "Palazzo Roverella": {
-   "ok": "2026-12-26",
-   "n": 1
-  },
-  "CAMERA": {
-   "ok": "2026-12-26",
-   "n": 5
   },
   "Forte di Bard": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 7
   },
-  "Museo Civico San Domenico": {
-   "ok": "2026-12-26",
+  "Fondazione Sandretto Re Rebaudengo": {
+   "ok": "2026-12-27",
+   "n": 5
+  },
+  "Palazzo Roverella": {
+   "ok": "2026-12-27",
    "n": 1
   },
   "GAM": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 7
+  },
+  "Museo Civico San Domenico": {
+   "ok": "2026-12-27",
+   "n": 1
   },
   "Palazzo Madama": {
    "ok": null,
@@ -107,39 +103,43 @@
    "errore": "nessuna mostra leggibile (9 pagine viste)"
   },
   "Palazzo Ducale": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 4
   },
-  "Palazzo dei Diamanti": {
-   "ok": "2026-12-26",
-   "n": 2
-  },
-  "Castello di Rivoli": {
-   "ok": "2026-12-26",
-   "n": 1
-  },
-  "Palazzo Bonaparte": {
-   "ok": "2026-12-26",
-   "n": 1
-  },
-  "MAXXI L’Aquila": {
-   "ok": "2026-12-26",
-   "n": 0
-  },
-  "Scuderie del Quirinale": {
-   "ok": "2026-12-26",
-   "n": 1
-  },
-  "MAXXI": {
-   "ok": "2026-12-26",
-   "n": 12
-  },
-  "MAO": {
-   "ok": "2026-12-26",
+  "CAMERA": {
+   "ok": "2026-12-27",
    "n": 5
   },
+  "Palazzo dei Diamanti": {
+   "ok": "2026-12-27",
+   "n": 2
+  },
+  "Palazzo Bonaparte": {
+   "ok": "2026-12-27",
+   "n": 1
+  },
+  "Castello di Rivoli": {
+   "ok": "2026-12-27",
+   "n": 1
+  },
+  "MAO": {
+   "ok": "2026-12-27",
+   "n": 5
+  },
+  "MAXXI L’Aquila": {
+   "ok": "2026-12-27",
+   "n": 0
+  },
+  "MAXXI": {
+   "ok": "2026-12-27",
+   "n": 13
+  },
+  "Scuderie del Quirinale": {
+   "ok": "2026-12-27",
+   "n": 1
+  },
   "MAN": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 4
   },
   "Galleria Nazionale dell’Umbria": {
@@ -147,13 +147,13 @@
    "dal": "2026-12-24",
    "errore": "fetch failed"
   },
-  "Musei Civici di Treviso": {
-   "ok": "2026-12-26",
-   "n": 2
-  },
   "Palazzo Esposizioni": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 4
+  },
+  "Musei Civici di Treviso": {
+   "ok": "2026-12-27",
+   "n": 2
   },
   "Fondazione Burri": {
    "ok": null,
@@ -161,59 +161,31 @@
    "errore": "nessuna mostra leggibile (14 pagine viste)"
   },
   "Musei Civici di Venezia": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 8
   },
   "Madre": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 1
   },
   "Musei in Comune": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 21
   },
-  "Villa Manin": {
-   "ok": "2026-12-26",
-   "n": 2
-  },
   "Museo di Capodimonte": {
-   "ok": "2026-12-26",
+   "ok": "2026-12-27",
    "n": 6
   },
   "Ministero della Cultura": {
-   "ok": "2026-12-26",
-   "n": 116
+   "ok": "2026-12-27",
+   "n": 110
+  },
+  "Villa Manin": {
+   "ok": "2026-12-27",
+   "n": 1
   }
  },
  "eventi": [
-  {
-   "u": "natale-al-museo-nazionale-romano",
-   "l": "https://cultura.gov.it/evento/natale-al-museo-nazionale-romano",
-   "t": "Natale al Museo Nazionale Romano",
-   "k": "musei",
-   "y": "Apertura festiva",
-   "s": "2026-12-25",
-   "e": "2026-12-26",
-   "v": "Museo nazionale romano - Palazzo Altemps",
-   "c": "Roma",
-   "r": "lazio",
-   "p": "RM",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "re-sonare-ridare-voce",
-   "l": "https://cultura.gov.it/evento/re-sonare-ridare-voce",
-   "t": "RE SONARE, Ridare Voce",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2026-11-20",
-   "e": "2026-12-26",
-   "v": "Archivio di Stato di Reggio Calabria",
-   "c": "Reggio di Calabria",
-   "r": "calabria",
-   "p": "RC",
-   "f": "Ministero della Cultura"
-  },
   {
    "u": "eventi-di-dicembre-2026-a-casa-pasolini",
    "l": "https://cultura.gov.it/evento/eventi-di-dicembre-2026-a-casa-pasolini",
@@ -2119,6 +2091,20 @@
    "f": "Musei Civici di Venezia"
   },
   {
+   "u": "m-maxxi-events-ritroviamoci",
+   "l": "https://www.maxxi.art/events/ritroviamoci/",
+   "t": "Ritroviamoci!",
+   "k": "mostre",
+   "y": "Mostra",
+   "s": "2026-03-20",
+   "e": "2027-02-14",
+   "v": "MAXXI",
+   "c": "Roma",
+   "r": "lazio",
+   "p": "RM",
+   "f": "MAXXI"
+  },
+  {
    "u": "mae-marina-abramovic-element",
    "l": "https://cultura.gov.it/evento/mae-marina-abramovic-element",
    "t": "MAE - Marina Abramović Element",
@@ -2159,20 +2145,6 @@
    "r": "lazio",
    "p": "RM",
    "f": "Musei in Comune"
-  },
-  {
-   "u": "m-villamanin-evento-rinascite-da-leonardo-da-vinci-al-contemporaneo",
-   "l": "https://www.villamanin.it/evento/rinascite-da-leonardo-da-vinci-al-contemporaneo/",
-   "t": "Rinascite. Da Leonardo da Vinci al contemporaneo",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2026-11-14",
-   "e": "2027-02-21",
-   "v": "Villa Manin",
-   "c": "Codroipo",
-   "r": "friuli",
-   "p": "UD",
-   "f": "Villa Manin"
   },
   {
    "u": "m-museodiromaintrastevere-it-mostra-evento-thin-line",
