@@ -1,146 +1,146 @@
 {
  "fonti": {
   "Gallerie Nazionali Barberini Corsini": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 23
   },
-  "Kunst Meran Merano Arte": {
-   "ok": "2026-12-28",
-   "n": 2
-  },
-  "Open Data Hub Alto Adige": {
-   "ok": "2026-12-28",
-   "n": 12
-  },
   "Centro Pecci": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 6
   },
-  "Museion": {
-   "ok": "2026-12-28",
-   "n": 3
-  },
-  "Santa Maria della Scala": {
-   "ok": "2026-12-28",
-   "n": 2
-  },
   "Palazzo Blu": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 1
   },
+  "Kunst Meran Merano Arte": {
+   "ok": "2026-12-29",
+   "n": 2
+  },
+  "Museion": {
+   "ok": "2026-12-29",
+   "n": 3
+  },
+  "Open Data Hub Alto Adige": {
+   "ok": "2026-12-29",
+   "n": 12
+  },
+  "Santa Maria della Scala": {
+   "ok": "2026-12-29",
+   "n": 2
+  },
   "Pinacoteca di Brera": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 3
   },
   "Gallerie d’Italia Milano": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
+   "n": 2
+  },
+  "Gallerie d’Italia Torino": {
+   "ok": "2026-12-29",
+   "n": 3
+  },
+  "Gallerie d’Italia Napoli": {
+   "ok": "2026-12-29",
    "n": 2
   },
   "Gallerie d’Italia Vicenza": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 2
+  },
+  "Palazzo Reale": {
+   "ok": "2026-12-29",
+   "n": 8
+  },
+  "Triennale": {
+   "ok": "2026-12-29",
+   "n": 8
   },
   "Fondazione Ragghianti": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (1 pagine viste)"
   },
-  "Gallerie d’Italia Napoli": {
-   "ok": "2026-12-28",
-   "n": 2
-  },
-  "Gallerie d’Italia Torino": {
-   "ok": "2026-12-28",
-   "n": 3
-  },
-  "Palazzo Reale": {
-   "ok": "2026-12-28",
-   "n": 8
-  },
-  "Triennale": {
-   "ok": "2026-12-28",
-   "n": 8
-  },
   "Musei Reali": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 3
   },
   "GAMeC": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 1
   },
   "Mart": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 6
   },
-  "Fondazione Sandretto Re Rebaudengo": {
-   "ok": "2026-12-28",
-   "n": 5
-  },
   "Palazzo Strozzi": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 4
   },
+  "Forte di Bard": {
+   "ok": "2026-12-29",
+   "n": 7
+  },
+  "Fondazione Sandretto Re Rebaudengo": {
+   "ok": "2026-12-29",
+   "n": 5
+  },
   "Palazzo Roverella": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 1
   },
   "GAM": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 7
   },
-  "Forte di Bard": {
-   "ok": "2026-12-28",
-   "n": 7
+  "Palazzo Ducale": {
+   "ok": "2026-12-29",
+   "n": 4
+  },
+  "CAMERA": {
+   "ok": "2026-12-29",
+   "n": 5
+  },
+  "Museo Civico San Domenico": {
+   "ok": "2026-12-29",
+   "n": 1
   },
   "Palazzo Madama": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (9 pagine viste)"
   },
-  "Palazzo Ducale": {
-   "ok": "2026-12-28",
-   "n": 4
-  },
-  "CAMERA": {
-   "ok": "2026-12-28",
-   "n": 5
-  },
-  "Museo Civico San Domenico": {
-   "ok": "2026-12-28",
-   "n": 1
-  },
   "Palazzo dei Diamanti": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 2
   },
   "Palazzo Bonaparte": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 1
   },
   "Castello di Rivoli": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 1
-  },
-  "MAXXI L’Aquila": {
-   "ok": "2026-12-28",
-   "n": 0
-  },
-  "MAXXI": {
-   "ok": "2026-12-28",
-   "n": 12
-  },
-  "MAO": {
-   "ok": "2026-12-28",
-   "n": 5
-  },
-  "MAN": {
-   "ok": "2026-12-28",
-   "n": 4
   },
   "Scuderie del Quirinale": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 1
+  },
+  "MAXXI": {
+   "ok": "2026-12-29",
+   "n": 12
+  },
+  "MAXXI L’Aquila": {
+   "ok": "2026-12-29",
+   "n": 0
+  },
+  "MAN": {
+   "ok": "2026-12-29",
+   "n": 4
+  },
+  "MAO": {
+   "ok": "2026-12-29",
+   "n": 5
   },
   "Galleria Nazionale dell’Umbria": {
    "ok": null,
@@ -148,11 +148,11 @@
    "errore": "fetch failed"
   },
   "Musei Civici di Treviso": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 2
   },
   "Palazzo Esposizioni": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 4
   },
   "Fondazione Burri": {
@@ -160,46 +160,32 @@
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (14 pagine viste)"
   },
-  "Musei Civici di Venezia": {
-   "ok": "2026-12-28",
-   "n": 8
-  },
   "Museo di Capodimonte": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 6
   },
+  "Musei Civici di Venezia": {
+   "ok": "2026-12-29",
+   "n": 8
+  },
   "Madre": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 1
   },
-  "Musei in Comune": {
-   "ok": "2026-12-28",
-   "n": 23
-  },
   "Villa Manin": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 2
   },
+  "Musei in Comune": {
+   "ok": "2026-12-29",
+   "n": 21
+  },
   "Ministero della Cultura": {
-   "ok": "2026-12-28",
+   "ok": "2026-12-29",
    "n": 109
   }
  },
  "eventi": [
-  {
-   "u": "m-museocivicodizoologia-it-mostra-evento-stem-un-secondo-0",
-   "l": "https://www.museocivicodizoologia.it/it/mostra-evento/stem-un-secondo-0",
-   "t": "S.T.E.M. in un secondo 4.0",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2026-11-27",
-   "e": "2026-12-29",
-   "v": "Museo Civico di Zoologia",
-   "c": "Roma",
-   "r": "lazio",
-   "p": "RM",
-   "f": "Musei in Comune"
-  },
   {
    "u": "mithra-luce-dalloriente-esposizione-permanente-del-gruppo-scultoreo-del-mithra-di-cavriglia",
    "l": "https://cultura.gov.it/evento/mithra-luce-dalloriente-esposizione-permanente-del-gruppo-scultoreo-del-mithra-di-cavriglia",
@@ -241,20 +227,6 @@
    "r": "basilicata",
    "p": "MT",
    "f": "Ministero della Cultura"
-  },
-  {
-   "u": "m-museocanonica-it-mostra-evento-casa-canonica",
-   "l": "https://www.museocanonica.it/it/mostra-evento/casa-canonica",
-   "t": "Casa Canonica",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2026-09-16",
-   "e": "2026-12-31",
-   "v": "Museo Pietro Canonica a Villa Borghese",
-   "c": "Roma",
-   "r": "lazio",
-   "p": "RM",
-   "f": "Musei in Comune"
   },
   {
    "u": "dicembre-2026-ad-altino",
