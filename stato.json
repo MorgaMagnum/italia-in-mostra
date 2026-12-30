@@ -1,59 +1,47 @@
 {
  "fonti": {
   "Gallerie Nazionali Barberini Corsini": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 23
   },
-  "Centro Pecci": {
-   "ok": "2026-12-29",
-   "n": 6
-  },
-  "Palazzo Blu": {
-   "ok": "2026-12-29",
-   "n": 1
-  },
   "Kunst Meran Merano Arte": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 2
-  },
-  "Museion": {
-   "ok": "2026-12-29",
-   "n": 3
-  },
-  "Open Data Hub Alto Adige": {
-   "ok": "2026-12-29",
-   "n": 12
   },
   "Santa Maria della Scala": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 2
+  },
+  "Centro Pecci": {
+   "ok": "2026-12-30",
+   "n": 6
+  },
+  "Museion": {
+   "ok": "2026-12-30",
+   "n": 3
   },
   "Pinacoteca di Brera": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 3
+  },
+  "Palazzo Blu": {
+   "ok": "2026-12-30",
+   "n": 1
+  },
+  "Open Data Hub Alto Adige": {
+   "ok": "2026-12-30",
+   "n": 12
   },
   "Gallerie d’Italia Milano": {
-   "ok": "2026-12-29",
-   "n": 2
-  },
-  "Gallerie d’Italia Torino": {
-   "ok": "2026-12-29",
-   "n": 3
-  },
-  "Gallerie d’Italia Napoli": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 2
   },
   "Gallerie d’Italia Vicenza": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 2
   },
   "Palazzo Reale": {
-   "ok": "2026-12-29",
-   "n": 8
-  },
-  "Triennale": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 8
   },
   "Fondazione Ragghianti": {
@@ -61,48 +49,52 @@
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (1 pagine viste)"
   },
-  "Musei Reali": {
-   "ok": "2026-12-29",
+  "Gallerie d’Italia Torino": {
+   "ok": "2026-12-30",
    "n": 3
   },
+  "Gallerie d’Italia Napoli": {
+   "ok": "2026-12-30",
+   "n": 2
+  },
+  "Triennale": {
+   "ok": "2026-12-30",
+   "n": 8
+  },
+  "Palazzo Strozzi": {
+   "ok": "2026-12-30",
+   "n": 4
+  },
   "GAMeC": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 1
   },
   "Mart": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 6
   },
-  "Palazzo Strozzi": {
-   "ok": "2026-12-29",
-   "n": 4
-  },
-  "Forte di Bard": {
-   "ok": "2026-12-29",
-   "n": 7
+  "Musei Reali": {
+   "ok": "2026-12-30",
+   "n": 3
   },
   "Fondazione Sandretto Re Rebaudengo": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 5
   },
+  "Forte di Bard": {
+   "ok": "2026-12-30",
+   "n": 7
+  },
   "Palazzo Roverella": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 1
   },
   "GAM": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 7
   },
-  "Palazzo Ducale": {
-   "ok": "2026-12-29",
-   "n": 4
-  },
-  "CAMERA": {
-   "ok": "2026-12-29",
-   "n": 5
-  },
   "Museo Civico San Domenico": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 1
   },
   "Palazzo Madama": {
@@ -110,37 +102,45 @@
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (9 pagine viste)"
   },
+  "Palazzo Ducale": {
+   "ok": "2026-12-30",
+   "n": 4
+  },
+  "CAMERA": {
+   "ok": "2026-12-30",
+   "n": 5
+  },
   "Palazzo dei Diamanti": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 2
   },
   "Palazzo Bonaparte": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 1
   },
   "Castello di Rivoli": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 1
-  },
-  "Scuderie del Quirinale": {
-   "ok": "2026-12-29",
-   "n": 1
-  },
-  "MAXXI": {
-   "ok": "2026-12-29",
-   "n": 12
   },
   "MAXXI L’Aquila": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 0
   },
-  "MAN": {
-   "ok": "2026-12-29",
-   "n": 4
+  "MAXXI": {
+   "ok": "2026-12-30",
+   "n": 12
   },
   "MAO": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 5
+  },
+  "Scuderie del Quirinale": {
+   "ok": "2026-12-30",
+   "n": 1
+  },
+  "MAN": {
+   "ok": "2026-12-30",
+   "n": 4
   },
   "Galleria Nazionale dell’Umbria": {
    "ok": null,
@@ -148,11 +148,15 @@
    "errore": "fetch failed"
   },
   "Musei Civici di Treviso": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 2
   },
+  "Museo di Capodimonte": {
+   "ok": "2026-12-30",
+   "n": 6
+  },
   "Palazzo Esposizioni": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 4
   },
   "Fondazione Burri": {
@@ -160,29 +164,25 @@
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (14 pagine viste)"
   },
-  "Museo di Capodimonte": {
-   "ok": "2026-12-29",
-   "n": 6
-  },
   "Musei Civici di Venezia": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 8
   },
   "Madre": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 1
   },
   "Villa Manin": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 2
   },
   "Musei in Comune": {
-   "ok": "2026-12-29",
+   "ok": "2026-12-30",
    "n": 21
   },
   "Ministero della Cultura": {
-   "ok": "2026-12-29",
-   "n": 109
+   "ok": "2026-12-30",
+   "n": 110
   }
  },
  "eventi": [
@@ -3314,7 +3314,7 @@
    "t": "Mostra di sculture \"DONNE\" al Kränzelhof",
    "k": "mostre",
    "y": "Mostra",
-   "s": "2026-06-14",
+   "s": "2026-06-29",
    "e": "2027-04-30",
    "v": "Cermes",
    "c": "Cermes",
@@ -3544,6 +3544,20 @@
    "c": "Caserta",
    "r": "campania",
    "p": "CE",
+   "f": "Ministero della Cultura"
+  },
+  {
+   "u": "mostra-in-hoc-signo-testimonianze-cristiane-tra-ostia-e-porto",
+   "l": "https://cultura.gov.it/evento/mostra-in-hoc-signo-testimonianze-cristiane-tra-ostia-e-porto",
+   "t": "Mostra: IN HOC SIGNO. Testimonianze cristiane tra Ostia e Porto",
+   "k": "mostre",
+   "y": "Mostra",
+   "s": "2026-05-21",
+   "e": "2027-05-24",
+   "v": "Parco archeologica di Ostia antica - Castello di Giulio II",
+   "c": "Roma",
+   "r": "lazio",
+   "p": "RM",
    "f": "Ministero della Cultura"
   },
   {
