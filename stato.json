@@ -1,100 +1,108 @@
 {
  "fonti": {
   "Gallerie Nazionali Barberini Corsini": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 23
   },
   "Kunst Meran Merano Arte": {
-   "ok": "2026-12-30",
-   "n": 2
-  },
-  "Santa Maria della Scala": {
-   "ok": "2026-12-30",
-   "n": 2
+   "ok": "2026-12-31",
+   "n": 3
   },
   "Centro Pecci": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 6
   },
-  "Museion": {
-   "ok": "2026-12-30",
-   "n": 3
-  },
-  "Pinacoteca di Brera": {
-   "ok": "2026-12-30",
-   "n": 3
-  },
   "Palazzo Blu": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 1
   },
+  "Museion": {
+   "ok": "2026-12-31",
+   "n": 3
+  },
   "Open Data Hub Alto Adige": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 12
   },
+  "Santa Maria della Scala": {
+   "ok": "2026-12-31",
+   "n": 2
+  },
+  "Pinacoteca di Brera": {
+   "ok": "2026-12-31",
+   "n": 3
+  },
   "Gallerie d’Italia Milano": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
+   "n": 2
+  },
+  "Gallerie d’Italia Napoli": {
+   "ok": "2026-12-31",
    "n": 2
   },
   "Gallerie d’Italia Vicenza": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 2
   },
-  "Palazzo Reale": {
-   "ok": "2026-12-30",
-   "n": 8
+  "Gallerie d’Italia Torino": {
+   "ok": "2026-12-31",
+   "n": 3
   },
   "Fondazione Ragghianti": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (1 pagine viste)"
   },
-  "Gallerie d’Italia Torino": {
-   "ok": "2026-12-30",
-   "n": 3
-  },
-  "Gallerie d’Italia Napoli": {
-   "ok": "2026-12-30",
-   "n": 2
-  },
   "Triennale": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 8
   },
-  "Palazzo Strozzi": {
-   "ok": "2026-12-30",
-   "n": 4
-  },
-  "GAMeC": {
-   "ok": "2026-12-30",
-   "n": 1
+  "Palazzo Reale": {
+   "ok": "2026-12-31",
+   "n": 8
   },
   "Mart": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 6
   },
   "Musei Reali": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 3
   },
-  "Fondazione Sandretto Re Rebaudengo": {
-   "ok": "2026-12-30",
-   "n": 5
+  "Palazzo Strozzi": {
+   "ok": "2026-12-31",
+   "n": 4
+  },
+  "GAMeC": {
+   "ok": "2026-12-31",
+   "n": 1
   },
   "Forte di Bard": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 7
   },
+  "Fondazione Sandretto Re Rebaudengo": {
+   "ok": "2026-12-31",
+   "n": 5
+  },
   "Palazzo Roverella": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 1
   },
   "GAM": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 7
   },
+  "CAMERA": {
+   "ok": "2026-12-31",
+   "n": 5
+  },
+  "Palazzo Ducale": {
+   "ok": "2026-12-31",
+   "n": 4
+  },
   "Museo Civico San Domenico": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 1
   },
   "Palazzo Madama": {
@@ -102,87 +110,79 @@
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (9 pagine viste)"
   },
-  "Palazzo Ducale": {
-   "ok": "2026-12-30",
-   "n": 4
-  },
-  "CAMERA": {
-   "ok": "2026-12-30",
-   "n": 5
+  "Castello di Rivoli": {
+   "ok": "2026-12-31",
+   "n": 1
   },
   "Palazzo dei Diamanti": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 2
   },
   "Palazzo Bonaparte": {
-   "ok": "2026-12-30",
-   "n": 1
-  },
-  "Castello di Rivoli": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 1
   },
   "MAXXI L’Aquila": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 0
   },
   "MAXXI": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 12
   },
   "MAO": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 5
   },
-  "Scuderie del Quirinale": {
-   "ok": "2026-12-30",
-   "n": 1
-  },
   "MAN": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 4
+  },
+  "Scuderie del Quirinale": {
+   "ok": "2026-12-31",
+   "n": 1
   },
   "Galleria Nazionale dell’Umbria": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "fetch failed"
   },
-  "Musei Civici di Treviso": {
-   "ok": "2026-12-30",
-   "n": 2
-  },
   "Museo di Capodimonte": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 6
   },
-  "Palazzo Esposizioni": {
-   "ok": "2026-12-30",
-   "n": 4
+  "Musei Civici di Treviso": {
+   "ok": "2026-12-31",
+   "n": 2
   },
   "Fondazione Burri": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (14 pagine viste)"
   },
+  "Palazzo Esposizioni": {
+   "ok": "2026-12-31",
+   "n": 4
+  },
   "Musei Civici di Venezia": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 8
   },
   "Madre": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 1
   },
-  "Villa Manin": {
-   "ok": "2026-12-30",
-   "n": 2
-  },
   "Musei in Comune": {
-   "ok": "2026-12-30",
+   "ok": "2026-12-31",
    "n": 21
   },
+  "Villa Manin": {
+   "ok": "2026-12-31",
+   "n": 2
+  },
   "Ministero della Cultura": {
-   "ok": "2026-12-30",
-   "n": 110
+   "ok": "2026-12-31",
+   "n": 111
   }
  },
  "eventi": [
@@ -3211,14 +3211,14 @@
    "f": "Open Data Hub Alto Adige"
   },
   {
-   "u": "negotivm-roma-e-il-mercato-del-mondo",
-   "l": "https://cultura.gov.it/evento/negotivm-roma-e-il-mercato-del-mondo",
-   "t": "NEGOTIVM. Roma e il mercato del mondo",
+   "u": "negotium-roma-e-il-mercato-del-mondo",
+   "l": "https://cultura.gov.it/evento/negotium-roma-e-il-mercato-del-mondo",
+   "t": "Negotium - Roma e il Mercato del Mondo",
    "k": "mostre",
    "y": "Mostra",
    "s": "2026-12-22",
    "e": "2027-04-15",
-   "v": "Castel Sant'Angelo",
+   "v": "Parco archeologico di Ostia Antica - Molo repubblicano e banchine",
    "c": "Roma",
    "r": "lazio",
    "p": "RM",
@@ -3979,6 +3979,20 @@
    "r": "liguria",
    "p": "GE",
    "f": "Palazzo Ducale"
+  },
+  {
+   "u": "m-kunstmeranoarte-oltre-lo-sguardo-gabriele-muenter-e-ricerche-artistiche-contemporanee",
+   "l": "https://kunstmeranoarte.org/it/mostre/oltre-lo-sguardo-gabriele-muenter-e-ricerche-artistiche-contemporanee/",
+   "t": "Oltre lo sguardo. Gabriele Münter e ricerche artistiche contemporanee",
+   "k": "mostre",
+   "y": "Mostra",
+   "s": "2027-06-12",
+   "e": "2027-10-10",
+   "v": "Kunst Meran Merano Arte",
+   "c": "Merano",
+   "r": "trentino",
+   "p": "BZ",
+   "f": "Kunst Meran Merano Arte"
   },
   {
    "u": "bz-7FFA6FC060F0406686DA7D5DA4FC65E9",
