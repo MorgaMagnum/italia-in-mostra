@@ -1,443 +1,191 @@
 {
  "fonti": {
   "Gallerie Nazionali Barberini Corsini": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 23
   },
-  "Kunst Meran Merano Arte": {
-   "ok": "2026-12-31",
-   "n": 3
+  "Open Data Hub Alto Adige": {
+   "ok": "2027-01-01",
+   "n": 12
   },
   "Centro Pecci": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 6
   },
   "Palazzo Blu": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 1
   },
   "Museion": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 3
   },
-  "Open Data Hub Alto Adige": {
-   "ok": "2026-12-31",
-   "n": 12
+  "Kunst Meran Merano Arte": {
+   "ok": "2027-01-01",
+   "n": 3
   },
   "Santa Maria della Scala": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 2
-  },
-  "Pinacoteca di Brera": {
-   "ok": "2026-12-31",
-   "n": 3
-  },
-  "Gallerie d’Italia Milano": {
-   "ok": "2026-12-31",
-   "n": 2
-  },
-  "Gallerie d’Italia Napoli": {
-   "ok": "2026-12-31",
-   "n": 2
-  },
-  "Gallerie d’Italia Vicenza": {
-   "ok": "2026-12-31",
-   "n": 2
-  },
-  "Gallerie d’Italia Torino": {
-   "ok": "2026-12-31",
-   "n": 3
   },
   "Fondazione Ragghianti": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (1 pagine viste)"
   },
-  "Triennale": {
-   "ok": "2026-12-31",
-   "n": 8
-  },
-  "Palazzo Reale": {
-   "ok": "2026-12-31",
-   "n": 8
-  },
-  "Mart": {
-   "ok": "2026-12-31",
-   "n": 6
-  },
-  "Musei Reali": {
-   "ok": "2026-12-31",
+  "Pinacoteca di Brera": {
+   "ok": "2027-01-01",
    "n": 3
   },
+  "Gallerie d’Italia Milano": {
+   "ok": "2027-01-01",
+   "n": 2
+  },
+  "Gallerie d’Italia Napoli": {
+   "ok": "2027-01-01",
+   "n": 2
+  },
+  "Gallerie d’Italia Vicenza": {
+   "ok": "2027-01-01",
+   "n": 2
+  },
+  "Gallerie d’Italia Torino": {
+   "ok": "2027-01-01",
+   "n": 3
+  },
+  "Palazzo Reale": {
+   "ok": "2027-01-01",
+   "n": 8
+  },
+  "Triennale": {
+   "ok": "2027-01-01",
+   "n": 8
+  },
   "Palazzo Strozzi": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 4
   },
+  "Musei Reali": {
+   "ok": "2027-01-01",
+   "n": 3
+  },
+  "Mart": {
+   "ok": "2027-01-01",
+   "n": 6
+  },
   "GAMeC": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 1
   },
-  "Forte di Bard": {
-   "ok": "2026-12-31",
-   "n": 7
-  },
   "Fondazione Sandretto Re Rebaudengo": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 5
   },
+  "Forte di Bard": {
+   "ok": "2027-01-01",
+   "n": 7
+  },
   "Palazzo Roverella": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 1
   },
   "GAM": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 7
   },
-  "CAMERA": {
-   "ok": "2026-12-31",
-   "n": 5
+  "Museo Civico San Domenico": {
+   "ok": "2027-01-01",
+   "n": 1
   },
   "Palazzo Ducale": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 4
   },
-  "Museo Civico San Domenico": {
-   "ok": "2026-12-31",
-   "n": 1
+  "CAMERA": {
+   "ok": "2027-01-01",
+   "n": 5
   },
   "Palazzo Madama": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (9 pagine viste)"
   },
-  "Castello di Rivoli": {
-   "ok": "2026-12-31",
-   "n": 1
-  },
   "Palazzo dei Diamanti": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 2
   },
   "Palazzo Bonaparte": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
+   "n": 1
+  },
+  "Castello di Rivoli": {
+   "ok": "2027-01-01",
    "n": 1
   },
   "MAXXI L’Aquila": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 0
   },
   "MAXXI": {
-   "ok": "2026-12-31",
-   "n": 12
+   "ok": "2027-01-01",
+   "n": 11
+  },
+  "Scuderie del Quirinale": {
+   "ok": "2027-01-01",
+   "n": 1
   },
   "MAO": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 5
   },
   "MAN": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 4
-  },
-  "Scuderie del Quirinale": {
-   "ok": "2026-12-31",
-   "n": 1
   },
   "Galleria Nazionale dell’Umbria": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "fetch failed"
   },
-  "Museo di Capodimonte": {
-   "ok": "2026-12-31",
-   "n": 6
+  "Palazzo Esposizioni": {
+   "ok": "2027-01-01",
+   "n": 4
   },
   "Musei Civici di Treviso": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 2
+  },
+  "Musei in Comune": {
+   "ok": "2027-01-01",
+   "n": 20
   },
   "Fondazione Burri": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (14 pagine viste)"
   },
-  "Palazzo Esposizioni": {
-   "ok": "2026-12-31",
-   "n": 4
-  },
   "Musei Civici di Venezia": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 8
   },
   "Madre": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 1
   },
-  "Musei in Comune": {
-   "ok": "2026-12-31",
-   "n": 21
-  },
   "Villa Manin": {
-   "ok": "2026-12-31",
+   "ok": "2027-01-01",
    "n": 2
   },
+  "Museo di Capodimonte": {
+   "ok": "2027-01-01",
+   "n": 6
+  },
   "Ministero della Cultura": {
-   "ok": "2026-12-31",
-   "n": 111
+   "ok": "2027-01-01",
+   "n": 106
   }
  },
  "eventi": [
-  {
-   "u": "mithra-luce-dalloriente-esposizione-permanente-del-gruppo-scultoreo-del-mithra-di-cavriglia",
-   "l": "https://cultura.gov.it/evento/mithra-luce-dalloriente-esposizione-permanente-del-gruppo-scultoreo-del-mithra-di-cavriglia",
-   "t": "“Mithra: luce dall’oriente”. Esposizione permanente del gruppo scultoreo del Mithra di Cavriglia",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2025-12-18",
-   "e": "2026-12-31",
-   "v": "Museo Archeologico Nazionale “Gaio Cilnio Mecenate”",
-   "c": "Arezzo",
-   "r": "toscana",
-   "p": "AR",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "m-maxxi-events-alberto-garutti",
-   "l": "https://www.maxxi.art/events/alberto-garutti/",
-   "t": "ALBERTO GARUTTI Temporali",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2023-10-07",
-   "e": "2026-12-31",
-   "v": "MAXXI",
-   "c": "Roma",
-   "r": "lazio",
-   "p": "RM",
-   "f": "MAXXI"
-  },
-  {
-   "u": "apertura-nuovo-allestimento-giuliana-degli-abissi",
-   "l": "https://cultura.gov.it/evento/apertura-nuovo-allestimento-giuliana-degli-abissi",
-   "t": "Apertura nuovo allestimento \"Giuliana degli Abissi\"",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2022-12-23",
-   "e": "2026-12-31",
-   "v": "Museo Archeologico Nazionale 'Domenico Ridola'",
-   "c": "Matera",
-   "r": "basilicata",
-   "p": "MT",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "dicembre-2026-ad-altino",
-   "l": "https://cultura.gov.it/evento/dicembre-2026-ad-altino",
-   "t": "Dicembre 2026 ad Altino",
-   "k": "altro",
-   "y": "Programma",
-   "s": "2026-12-01",
-   "e": "2026-12-31",
-   "v": "Parco archeologico di Altino",
-   "c": "Quarto d'Altino",
-   "r": "veneto",
-   "p": "VE",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "dicembre-2026-al-museo-archeologico-lametino",
-   "l": "https://cultura.gov.it/evento/dicembre-2026-al-museo-archeologico-lametino",
-   "t": "Dicembre 2026 al Museo Archeologico Lametino",
-   "k": "spettacoli",
-   "y": "Festival",
-   "s": "2026-12-01",
-   "e": "2026-12-31",
-   "v": "Museo archeologico lametino",
-   "c": "Lamezia Terme",
-   "r": "calabria",
-   "p": "CZ",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "dicembre-al-museo-nazionale-archeologia-del-mare-di-caorle",
-   "l": "https://cultura.gov.it/evento/dicembre-al-museo-nazionale-archeologia-del-mare-di-caorle",
-   "t": "Dicembre al Museo nazionale archeologia del Mare di Caorle",
-   "k": "altro",
-   "y": "Programma",
-   "s": "2026-12-01",
-   "e": "2026-12-31",
-   "v": "Museo nazionale di archeologia del mare",
-   "c": "Caorle",
-   "r": "veneto",
-   "p": "VE",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "gli-impianti-di-carta-tra-visioni-interrotte-e-progetti-sportivi-realizzati",
-   "l": "https://cultura.gov.it/evento/gli-impianti-di-carta-tra-visioni-interrotte-e-progetti-sportivi-realizzati",
-   "t": "Gli impianti di carta. Tra visioni interrotte e progetti sportivi realizzati",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2026-10-30",
-   "e": "2026-12-31",
-   "v": "Archivio di Stato di Taranto",
-   "c": "Taranto",
-   "r": "puglia",
-   "p": "TA",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "m-museicapitolini-it-mostra-evento-il-colosso-di-costantino",
-   "l": "https://www.museicapitolini.org/it/mostra-evento/il-colosso-di-costantino",
-   "t": "Il Colosso di Costantino",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2026-01-01",
-   "e": "2026-12-31",
-   "v": "Musei Capitolini",
-   "c": "Roma",
-   "r": "lazio",
-   "p": "RM",
-   "f": "Musei in Comune"
-  },
-  {
-   "u": "c-sarmi",
-   "l": "https://www.uffizi.it/",
-   "t": "Il genio di Sarmi",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2026-06-18",
-   "e": "2026-12-31",
-   "v": "Museo della Moda, Palazzo Pitti",
-   "c": "Firenze",
-   "r": "toscana",
-   "p": "FI",
-   "f": "Museo della Moda, Palazzo Pitti"
-  },
-  {
-   "u": "il-museo-di-palazzo-lanfranchi-riapre-con-una-nuova-esperienza-di-visita",
-   "l": "https://cultura.gov.it/evento/il-museo-di-palazzo-lanfranchi-riapre-con-una-nuova-esperienza-di-visita",
-   "t": "Il Museo di Palazzo Lanfranchi riapre con una nuova esperienza di visita",
-   "k": "musei",
-   "y": "Nuova Apertura",
-   "s": "2024-10-14",
-   "e": "2026-12-31",
-   "v": "Museo nazionale di Matera - Palazzo Lanfranchi",
-   "c": "Matera",
-   "r": "basilicata",
-   "p": "MT",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "irregolari-voci-di-donne-dal-manicomio-di-maggiano",
-   "l": "https://cultura.gov.it/evento/irregolari-voci-di-donne-dal-manicomio-di-maggiano",
-   "t": "Irregolari - Voci di donne dal manicomio di Maggiano",
-   "k": "altro",
-   "y": "Programma",
-   "s": "2026-06-05",
-   "e": "2026-12-31",
-   "v": "Archivio di Stato di Lucca",
-   "c": "Lucca",
-   "r": "toscana",
-   "p": "LU",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "La%20Biblioteca%20dei%20Girolamini:%20un%20giorno%20all%27anno,%20tutto%20l%27anno",
-   "l": "https://cultura.gov.it/evento/La%20Biblioteca%20dei%20Girolamini:%20un%20giorno%20all%27anno,%20tutto%20l%27anno",
-   "t": "La Biblioteca dei Girolamini: un giorno all'anno, tutto l'anno",
-   "k": "visite",
-   "y": "Attività Didattica",
-   "s": "2026-12-03",
-   "e": "2026-12-31",
-   "v": "Complesso monumentale e Biblioteca dei Girolamini di Napoli",
-   "c": "Napoli",
-   "r": "campania",
-   "p": "NA",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "la-notte-degli-archivi-2026-mia-missing-in-archives-il-podcast-dellarchivio-di-stato-di-siena",
-   "l": "https://cultura.gov.it/evento/la-notte-degli-archivi-2026-mia-missing-in-archives-il-podcast-dellarchivio-di-stato-di-siena",
-   "t": "LA NOTTE DEGLI ARCHIVI 2026 - M.I.A. - Missing in Archives - il podcast dell'Archivio di Stato di Siena",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2026-06-05",
-   "e": "2026-12-31",
-   "v": "Archivio di Stato di Siena Banchi di Sotto, 52",
-   "c": "Siena",
-   "r": "toscana",
-   "p": "SI",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "ll-museo-delle-arti-e-tradizioni-popolari-dellalta-valle-del-tevere-di-palazzo-taglieschi-e-il-museo-della-battaglia-e-di-anghiari-inaugurano-i-nuovi-allestimenti-dedicati-alle-ceramiche-tradizionali-anghiaresi-e-alle-armi-storiche",
-   "l": "https://cultura.gov.it/evento/ll-museo-delle-arti-e-tradizioni-popolari-dellalta-valle-del-tevere-di-palazzo-taglieschi-e-il-museo-della-battaglia-e-di-anghiari-inaugurano-i-nuovi-allestimenti-dedicati-alle-ceramiche-tradizionali-anghiaresi-e-alle-armi-storiche",
-   "t": "ll Museo delle Arti e Tradizioni Popolari dell’Alta Valle del Tevere di Palazzo Taglieschi e il Museo della…",
-   "k": "altro",
-   "y": "Programma",
-   "s": "2025-12-15",
-   "e": "2026-12-31",
-   "v": "Museo delle arti e tradizioni popolari dell’Alta valle del Tevere - Palazzo Taglieschi",
-   "c": "Anghiari",
-   "r": "toscana",
-   "p": "AR",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "musei-nazionali-di-matera-a-ci-appartjn-vicinati-etnografie-di-oggetti",
-   "l": "https://cultura.gov.it/evento/musei-nazionali-di-matera-a-ci-appartjn-vicinati-etnografie-di-oggetti",
-   "t": "Musei nazionali di Matera - A cì appartjn? Vicinati. Etnografie di oggetti",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2024-07-24",
-   "e": "2026-12-31",
-   "v": "Ex Ospedale San Rocco con annessa Chiesa di Cristo Flagellato",
-   "c": "Matera",
-   "r": "basilicata",
-   "p": "MT",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "orari-di-apertura-nel-periodo-natalizio-museo-nazionale-atestino-este-pd",
-   "l": "https://cultura.gov.it/evento/orari-di-apertura-nel-periodo-natalizio-museo-nazionale-atestino-este-pd",
-   "t": "Orari di apertura nel periodo festivo , Museo nazionale Atestino, Este (PD)",
-   "k": "musei",
-   "y": "Apertura festiva",
-   "s": "2026-12-24",
-   "e": "2026-12-31",
-   "v": "Museo nazionale Atestino",
-   "c": "Este",
-   "r": "veneto",
-   "p": "PD",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "riapre-dopo-undici-anni-il-santuario-di-hera-sul-fiume-sele-nuovo-percorso-il-tempio-al-confine-hera-e-il-paesaggio-del-sele",
-   "l": "https://cultura.gov.it/evento/riapre-dopo-undici-anni-il-santuario-di-hera-sul-fiume-sele-nuovo-percorso-il-tempio-al-confine-hera-e-il-paesaggio-del-sele",
-   "t": "Riapre dopo undici anni il Santuario di Hera sul fiume Sele. Nuovo percorso “Il tempio al confine – Hera e il…",
-   "k": "visite",
-   "y": "Visita Guidata",
-   "s": "2025-12-04",
-   "e": "2026-12-31",
-   "v": "Parchi archeologici di Paestum e Velia - Area archeologica del Santuario di Hera alla Foce",
-   "c": "Capaccio Paestum",
-   "r": "campania",
-   "p": "SA",
-   "f": "Ministero della Cultura"
-  },
-  {
-   "u": "visite-alla-mostra-non-solo-libri-una-bibliotecamuseo-per-tutti",
-   "l": "https://cultura.gov.it/evento/visite-alla-mostra-non-solo-libri-una-bibliotecamuseo-per-tutti",
-   "t": "Visite alla mostra \"Non solo libri: una Biblioteca/Museo per tutti\".",
-   "k": "mostre",
-   "y": "Mostra",
-   "s": "2026-12-03",
-   "e": "2026-12-31",
-   "v": "Biblioteca Nazionale di Bari",
-   "c": "Bari",
-   "r": "puglia",
-   "p": "BA",
-   "f": "Ministero della Cultura"
-  },
   {
    "u": "natale-al-museo-2026",
    "l": "https://cultura.gov.it/evento/natale-al-museo-2026",
@@ -464,6 +212,20 @@
    "c": "Roma",
    "r": "lazio",
    "p": "RM",
+   "f": "Ministero della Cultura"
+  },
+  {
+   "u": "1-gennaio-apertura-straordinaria-a-forte-santa-tecla",
+   "l": "https://cultura.gov.it/evento/1-gennaio-apertura-straordinaria-a-forte-santa-tecla",
+   "t": "1 gennaio Apertura straordinaria a Forte Santa Tecla",
+   "k": "musei",
+   "y": "Apertura Straordinaria",
+   "s": "2027-01-01",
+   "e": "2027-01-03",
+   "v": "Forte di Santa Tecla Giardini Vittorio Veneto, 34",
+   "c": "Sanremo",
+   "r": "liguria",
+   "p": "IM",
    "f": "Ministero della Cultura"
   },
   {
@@ -507,6 +269,48 @@
    "r": "lazio",
    "p": "RM",
    "f": "Musei in Comune"
+  },
+  {
+   "u": "1-gennaio-apertura-straordinaria-al-museo-preistorico-dei-balzi-rossi",
+   "l": "https://cultura.gov.it/evento/1-gennaio-apertura-straordinaria-al-museo-preistorico-dei-balzi-rossi",
+   "t": "1 gennaio Apertura straordinaria al Museo Preistorico dei Balzi Rossi",
+   "k": "musei",
+   "y": "Apertura festiva",
+   "s": "2027-01-01",
+   "e": "2027-01-06",
+   "v": "Museo preistorico dei \"Balzi Rossi\" e zona archeologica",
+   "c": "Ventimiglia",
+   "r": "liguria",
+   "p": "IM",
+   "f": "Ministero della Cultura"
+  },
+  {
+   "u": "1-gennaio-apertura-straordinaria-allarea-archeologica-di-nervia",
+   "l": "https://cultura.gov.it/evento/1-gennaio-apertura-straordinaria-allarea-archeologica-di-nervia",
+   "t": "1 gennaio Apertura Straordinaria All'area archeologica di Nervia",
+   "k": "musei",
+   "y": "Apertura festiva",
+   "s": "2027-01-01",
+   "e": "2027-01-06",
+   "v": "Area archeologica di Nervia",
+   "c": "Ventimiglia",
+   "r": "liguria",
+   "p": "IM",
+   "f": "Ministero della Cultura"
+  },
+  {
+   "u": "1-gennaio-apertura-straordinaria-alla-fortezza-di-sarzanello",
+   "l": "https://cultura.gov.it/evento/1-gennaio-apertura-straordinaria-alla-fortezza-di-sarzanello",
+   "t": "1 gennaio apertura straordinaria alla Fortezza di Sarzanello",
+   "k": "musei",
+   "y": "Apertura Straordinaria",
+   "s": "2027-01-01",
+   "e": "2027-01-06",
+   "v": "Fortezza di Castruccio Castracani - Castello di Sarzanello",
+   "c": "Sarzana",
+   "r": "liguria",
+   "p": "SP",
+   "f": "Ministero della Cultura"
   },
   {
    "u": "aperture-durante-le-festivita-natalizie-museo-archeologico-nazionale-di-sarsina",
@@ -562,6 +366,20 @@
    "c": "Arezzo",
    "r": "toscana",
    "p": "AR",
+   "f": "Ministero della Cultura"
+  },
+  {
+   "u": "festivita-gennaio-palazzo-milzetti",
+   "l": "https://cultura.gov.it/evento/festivita-gennaio-palazzo-milzetti",
+   "t": "Festivita' Gennaio Palazzo Milzetti",
+   "k": "musei",
+   "y": "Apertura Straordinaria",
+   "s": "2027-01-01",
+   "e": "2027-01-06",
+   "v": "Palazzo Milzetti - Museo nazionale dell'età neoclassica in Romagna",
+   "c": "Faenza",
+   "r": "emilia",
+   "p": "RA",
    "f": "Ministero della Cultura"
   },
   {
