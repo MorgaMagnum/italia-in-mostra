@@ -1,108 +1,108 @@
 {
  "fonti": {
   "Gallerie Nazionali Barberini Corsini": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 23
   },
-  "Open Data Hub Alto Adige": {
-   "ok": "2027-01-01",
-   "n": 12
-  },
   "Centro Pecci": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 6
   },
-  "Palazzo Blu": {
-   "ok": "2027-01-01",
-   "n": 1
-  },
-  "Museion": {
-   "ok": "2027-01-01",
+  "Kunst Meran Merano Arte": {
+   "ok": "2027-01-02",
    "n": 3
   },
-  "Kunst Meran Merano Arte": {
-   "ok": "2027-01-01",
+  "Museion": {
+   "ok": "2027-01-02",
    "n": 3
   },
   "Santa Maria della Scala": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 2
+  },
+  "Palazzo Blu": {
+   "ok": "2027-01-02",
+   "n": 1
+  },
+  "Open Data Hub Alto Adige": {
+   "ok": "2027-01-02",
+   "n": 12
+  },
+  "Pinacoteca di Brera": {
+   "ok": "2027-01-02",
+   "n": 3
+  },
+  "Gallerie d’Italia Milano": {
+   "ok": "2027-01-02",
+   "n": 2
+  },
+  "Gallerie d’Italia Vicenza": {
+   "ok": "2027-01-02",
+   "n": 2
+  },
+  "Gallerie d’Italia Napoli": {
+   "ok": "2027-01-02",
+   "n": 2
+  },
+  "Gallerie d’Italia Torino": {
+   "ok": "2027-01-02",
+   "n": 3
+  },
+  "Palazzo Reale": {
+   "ok": "2027-01-02",
+   "n": 8
+  },
+  "Triennale": {
+   "ok": "2027-01-02",
+   "n": 8
+  },
+  "Palazzo Strozzi": {
+   "ok": "2027-01-02",
+   "n": 4
+  },
+  "Musei Reali": {
+   "ok": "2027-01-02",
+   "n": 3
   },
   "Fondazione Ragghianti": {
    "ok": null,
    "dal": "2026-12-24",
    "errore": "nessuna mostra leggibile (1 pagine viste)"
   },
-  "Pinacoteca di Brera": {
-   "ok": "2027-01-01",
-   "n": 3
-  },
-  "Gallerie d’Italia Milano": {
-   "ok": "2027-01-01",
-   "n": 2
-  },
-  "Gallerie d’Italia Napoli": {
-   "ok": "2027-01-01",
-   "n": 2
-  },
-  "Gallerie d’Italia Vicenza": {
-   "ok": "2027-01-01",
-   "n": 2
-  },
-  "Gallerie d’Italia Torino": {
-   "ok": "2027-01-01",
-   "n": 3
-  },
-  "Palazzo Reale": {
-   "ok": "2027-01-01",
-   "n": 8
-  },
-  "Triennale": {
-   "ok": "2027-01-01",
-   "n": 8
-  },
-  "Palazzo Strozzi": {
-   "ok": "2027-01-01",
-   "n": 4
-  },
-  "Musei Reali": {
-   "ok": "2027-01-01",
-   "n": 3
-  },
   "Mart": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 6
   },
   "GAMeC": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 1
   },
-  "Fondazione Sandretto Re Rebaudengo": {
-   "ok": "2027-01-01",
-   "n": 5
-  },
   "Forte di Bard": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 7
   },
   "Palazzo Roverella": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 1
+  },
+  "Fondazione Sandretto Re Rebaudengo": {
+   "ok": "2027-01-02",
+   "n": 5
   },
   "GAM": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 7
   },
-  "Museo Civico San Domenico": {
-   "ok": "2027-01-01",
-   "n": 1
-  },
   "Palazzo Ducale": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 4
   },
+  "Museo Civico San Domenico": {
+   "ok": "2027-01-02",
+   "n": 1
+  },
   "CAMERA": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 5
   },
   "Palazzo Madama": {
@@ -111,36 +111,36 @@
    "errore": "nessuna mostra leggibile (9 pagine viste)"
   },
   "Palazzo dei Diamanti": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 2
   },
   "Palazzo Bonaparte": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 1
   },
   "Castello di Rivoli": {
-   "ok": "2027-01-01",
-   "n": 1
-  },
-  "MAXXI L’Aquila": {
-   "ok": "2027-01-01",
-   "n": 0
-  },
-  "MAXXI": {
-   "ok": "2027-01-01",
-   "n": 11
-  },
-  "Scuderie del Quirinale": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 1
   },
   "MAO": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 5
   },
+  "MAXXI": {
+   "ok": "2027-01-02",
+   "n": 12
+  },
+  "MAXXI L’Aquila": {
+   "ok": "2027-01-02",
+   "n": 0
+  },
   "MAN": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 4
+  },
+  "Scuderie del Quirinale": {
+   "ok": "2027-01-02",
+   "n": 1
   },
   "Galleria Nazionale dell’Umbria": {
    "ok": null,
@@ -148,16 +148,16 @@
    "errore": "fetch failed"
   },
   "Palazzo Esposizioni": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 4
   },
   "Musei Civici di Treviso": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 2
   },
   "Musei in Comune": {
-   "ok": "2027-01-01",
-   "n": 20
+   "ok": "2027-01-02",
+   "n": 22
   },
   "Fondazione Burri": {
    "ok": null,
@@ -165,24 +165,24 @@
    "errore": "nessuna mostra leggibile (14 pagine viste)"
   },
   "Musei Civici di Venezia": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 8
   },
   "Madre": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 1
   },
-  "Villa Manin": {
-   "ok": "2027-01-01",
-   "n": 2
-  },
   "Museo di Capodimonte": {
-   "ok": "2027-01-01",
+   "ok": "2027-01-02",
    "n": 6
   },
+  "Villa Manin": {
+   "ok": "2027-01-02",
+   "n": 2
+  },
   "Ministero della Cultura": {
-   "ok": "2027-01-01",
-   "n": 106
+   "ok": "2027-01-02",
+   "n": 109
   }
  },
  "eventi": [
@@ -308,6 +308,34 @@
    "e": "2027-01-06",
    "v": "Fortezza di Castruccio Castracani - Castello di Sarzanello",
    "c": "Sarzana",
+   "r": "liguria",
+   "p": "SP",
+   "f": "Ministero della Cultura"
+  },
+  {
+   "u": "6-gennaio-apertura-straordinaria-alla-villa-romana-del-varignano",
+   "l": "https://cultura.gov.it/evento/6-gennaio-apertura-straordinaria-alla-villa-romana-del-varignano",
+   "t": "6 gennaio - Apertura straordinaria alla Villa Romana del Varignano",
+   "k": "musei",
+   "y": "Apertura Straordinaria",
+   "s": "2027-01-02",
+   "e": "2027-01-06",
+   "v": "Villa romana del Varignano",
+   "c": "Portovenere",
+   "r": "liguria",
+   "p": "SP",
+   "f": "Ministero della Cultura"
+  },
+  {
+   "u": "6-gennaio-apertura-straordinaria-al-castello-di-san-terenzo",
+   "l": "https://cultura.gov.it/evento/6-gennaio-apertura-straordinaria-al-castello-di-san-terenzo",
+   "t": "6 gennaio Apertura straordinaria al castello di San Terenzo",
+   "k": "musei",
+   "y": "Apertura festiva",
+   "s": "2027-01-02",
+   "e": "2027-01-06",
+   "v": "Castello di San Terenzo",
+   "c": "Lerici",
    "r": "liguria",
    "p": "SP",
    "f": "Ministero della Cultura"
@@ -1433,6 +1461,20 @@
    "f": "MAXXI"
   },
   {
+   "u": "gennaio-al-museo-nazionale-archeologia-del-mare-di-caorle",
+   "l": "https://cultura.gov.it/evento/gennaio-al-museo-nazionale-archeologia-del-mare-di-caorle",
+   "t": "Gennaio al Museo nazionale archeologia del Mare di Caorle",
+   "k": "altro",
+   "y": "Programma",
+   "s": "2027-01-02",
+   "e": "2027-01-31",
+   "v": "Museo nazionale di archeologia del mare",
+   "c": "Caorle",
+   "r": "veneto",
+   "p": "VE",
+   "f": "Ministero della Cultura"
+  },
+  {
    "u": "m-palazzorealemilano-w-brueghel",
    "l": "https://www.palazzorealemilano.it/w/brueghel",
    "t": "I Brueghel",
@@ -1459,6 +1501,20 @@
    "r": "friuli",
    "p": "TS",
    "f": "Ministero della Cultura"
+  },
+  {
+   "u": "m-arapacis-it-mostra-evento-l-ara-si-rivela-2027",
+   "l": "https://www.arapacis.it/it/mostra-evento/l-ara-si-rivela-2027",
+   "t": "L’Ara si rivela 2027",
+   "k": "mostre",
+   "y": "Mostra",
+   "s": "2027-01-02",
+   "e": "2027-01-31",
+   "v": "Museo dell'Ara Pacis",
+   "c": "Roma",
+   "r": "lazio",
+   "p": "RM",
+   "f": "Musei in Comune"
   },
   {
    "u": "m-maotorino-it-evento-made-in-china",
@@ -1529,6 +1585,20 @@
    "r": "calabria",
    "p": "CS",
    "f": "Ministero della Cultura"
+  },
+  {
+   "u": "m-museivillatorloniatra-evento-visite-singoli-gennaio-2027-al-bunker-e-ai-rifugi-antiaerei",
+   "l": "https://www.museivillatorlonia.it/it/mostra-evento/visite-singoli-gennaio-2027-al-bunker-e-ai-rifugi-antiaerei",
+   "t": "Visite per singoli gennaio 2027 al Bunker e ai rifugi antiaerei",
+   "k": "mostre",
+   "y": "Mostra",
+   "s": "2027-01-02",
+   "e": "2027-01-31",
+   "v": "Musei di Villa Torlonia",
+   "c": "Roma",
+   "r": "lazio",
+   "p": "RM",
+   "f": "Musei in Comune"
   },
   {
    "u": "m-centropecci-programma-mostre-vivono-documenti",
@@ -1865,6 +1935,20 @@
    "r": "trentino",
    "p": "TN",
    "f": "Mart"
+  },
+  {
+   "u": "m-maxxi-events-il-corpo-gioca-e-il-gioco-riunisce-1gennaio",
+   "l": "https://www.maxxi.art/events/il-corpo-gioca-e-il-gioco-riunisce-1gennaio/",
+   "t": "Il corpo gioca e il gioco riunisce",
+   "k": "mostre",
+   "y": "Mostra",
+   "s": "2026-03-20",
+   "e": "2027-02-14",
+   "v": "MAXXI",
+   "c": "Roma",
+   "r": "lazio",
+   "p": "RM",
+   "f": "MAXXI"
   },
   {
    "u": "m-mostrepalazzobonaparte-mostra-kandinsky",
